@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.2 (2026-11-22)
+
+- Refresh the bundled Composer dependencies without changing PHP compatibility. ([`2a12e55`](https://github.com/wpelevator/basement/commit/2a12e556747ffdb182f8961d98b6115048ab69af))
+
 ## 0.9.1 (2026-09-11)
 
 - The "Configure Updates" links in the plugin list and the activation notice point to the settings page under Settings on single sites. They used to link to the non-existent `wp-admin/settings.php`.
